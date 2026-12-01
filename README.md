@@ -1,4 +1,3 @@
-
 # WebPortal for Students
 
 ## Project Overview
